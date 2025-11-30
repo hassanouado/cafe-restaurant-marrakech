@@ -1,0 +1,63 @@
+{
+    "common": {
+        "open": "Open",
+        "closed": "Closed",
+        "book": "Book Now",
+        "menu": "Menu",
+        "contact": "Contact",
+        "reviews": "Reviews"
+    },
+    "hero": {
+        "title": "Authentic Flavors of Marrakech",
+        "subtitle": "Tajines, couscous, and homemade sweets",
+        "cta_book": "Book a Table",
+        "cta_map": "Get Directions",
+        "cta_call": "Call Now"
+    },
+    "about": {
+        "title": "About Us",
+        "description": "Located in the heart of Marrakech, Cafe & Restaurant Traditionnel invites you to taste Moroccan authenticity. Our simmered tajines, family couscous, and mint desserts are carefully prepared according to recipes passed down from generation to generation."
+    },
+    "menu": {
+        "title": "Our Menu",
+        "categories": {
+            "starters": "Starters",
+            "soups": "Soups",
+            "tajines": "Tajines",
+            "dishes": "Main Dishes",
+            "desserts": "Desserts & Drinks"
+        },
+        "items": {
+            "harira": {
+                "name": "Harira",
+                "desc": "Traditional Moroccan soup with lentils and chickpeas",
+                "price": "30 MAD"
+            },
+            "chicken_tajine": {
+                "name": "Chicken Tajine",
+                "desc": "Chicken with preserved lemon and olives",
+                "price": "70 MAD"
+            },
+            "kefta_tajine": {
+                "name": "Kefta Tajine",
+                "desc": "Meatballs in spicy tomato sauce with eggs",
+                "price": "75 MAD"
+            },
+            "couscous": {
+                "name": "Royal Couscous (5 ppl)",
+                "desc": "Family platter with 7 vegetables and meat",
+                "price": "350 MAD"
+            },
+            "salad": {
+                "name": "Moroccan Salad",
+                "desc": "Fresh tomatoes, onions, and grilled peppers",
+                "price": "35 MAD"
+            },
+            "tea": {
+                "name": "Mint Tea",
+                "desc": "Traditional green tea with fresh mint",
+                "price": "15 MAD"
+            }
+        }
+    }
+}

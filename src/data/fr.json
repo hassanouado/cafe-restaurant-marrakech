@@ -1,0 +1,63 @@
+{
+    "common": {
+        "open": "Ouvert",
+        "closed": "Fermé",
+        "book": "Réserver",
+        "menu": "Menu",
+        "contact": "Contact",
+        "reviews": "Avis"
+    },
+    "hero": {
+        "title": "Saveurs authentiques de Marrakech",
+        "subtitle": "Tajines, couscous et douceurs maison",
+        "cta_book": "Réserver une table",
+        "cta_map": "Itinéraire",
+        "cta_call": "Appeler"
+    },
+    "about": {
+        "title": "À propos",
+        "description": "Situé au cœur de Marrakech, Cafe & Restaurant Traditionnel vous invite à goûter l'authenticité marocaine. Nos tajines mijotés, couscous familiaux et desserts à la menthe sont préparés avec soin selon des recettes transmises de génération en génération."
+    },
+    "menu": {
+        "title": "Notre Menu",
+        "categories": {
+            "starters": "Entrées",
+            "soups": "Soupes",
+            "tajines": "Tajines",
+            "dishes": "Plats",
+            "desserts": "Desserts & Boissons"
+        },
+        "items": {
+            "harira": {
+                "name": "Harira",
+                "desc": "Soupe marocaine traditionnelle aux lentilles et pois chiches",
+                "price": "30 MAD"
+            },
+            "chicken_tajine": {
+                "name": "Tajine au Poulet",
+                "desc": "Poulet au citron confit et olives",
+                "price": "70 MAD"
+            },
+            "kefta_tajine": {
+                "name": "Tajine Kefta",
+                "desc": "Boulettes de viande à la sauce tomate épicée et œufs",
+                "price": "75 MAD"
+            },
+            "couscous": {
+                "name": "Couscous Royal (5 pers)",
+                "desc": "Plat familial avec 7 légumes et viande",
+                "price": "350 MAD"
+            },
+            "salad": {
+                "name": "Salade Marocaine",
+                "desc": "Tomates, oignons et poivrons grillés",
+                "price": "35 MAD"
+            },
+            "tea": {
+                "name": "Thé à la Menthe",
+                "desc": "Thé vert traditionnel à la menthe fraîche",
+                "price": "15 MAD"
+            }
+        }
+    }
+}
